@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Calculator</title>
+    </head>
+    <body>
+        <h1>Simple Calculator</h1>
+        <p>Perform all Operations</p>
+        <p id="add"></p>
+        <p id="subtract"></p>
+        <p id="multiply"></p>
+        <p id="divide"></p>
+
+
+        <script>
+
+            var num1=6
+            var num2=2
+
+            var add= num1+num2
+            var subtract= num1-num2
+            var multiply= num1*num2
+            var divide= num1/num2
+          // I have declared the operations there values
+          document.getElementById("add").innerHTML= "The Sum of Two numbers is: " + add;
+          document.getElementById("subtract").innerHTML = "The Difference of Two numbers is: " + subtract;
+          document.getElementById("multiply").innerHTML = "The Product of Two numbers is: " + multiply;
+          document.getElementById("divide").innerHTML = "The DIV of Two numbers is: " + divide;
+
+
+        </script>
+
+    </body>
+</html>
